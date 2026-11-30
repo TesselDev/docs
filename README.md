@@ -21,7 +21,7 @@ How Tessel works, from the pool up. App: [tessel.family](https://tessel.family).
                                                    TesselHub
 ```
 
-Addresses: [TesselDev/contracts](https://github.com/TesselDev/contracts#deployed-on-robinhood-chain-4663). Data: [TesselDev/api](https://github.com/TesselDev/api).
+Addresses: [TesselDev/tessel-contracts](https://github.com/TesselDev/tessel-contracts#deployed-on-robinhood-chain-4663). Data: [TesselDev/api](https://github.com/TesselDev/api).
 
 ## License
 
