@@ -19,4 +19,4 @@ band and an expiry. Tokens leaving a charter go to its owner. The owner can revo
 ## Credit (TesselCredit)
 
 Fixed-term USDG loans against positions. Terms and limits are in the
-[source](https://github.com/TesselDev/contracts/blob/main/src/TesselCredit.sol).
+[source](https://github.com/TesselDev/tessel-contracts/blob/main/src/TesselCredit.sol).
